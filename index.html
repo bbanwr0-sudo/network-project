@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء شبكة صغيرة للمبتدئين</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌐 إنشاء شبكة صغيرة للمبتدئين</h1>
+            <p class="subtitle">دليل عملي تفاعلي لفهم وبناء شبكة محلية بسيطة</p>
+        </header>
+
+        <nav class="navbar">
+            <button class="nav-btn active" data-section="home">الرئيسية</button>
+            <button class="nav-btn" data-section="concepts">المفاهيم</button>
+            <button class="nav-btn" data-section="equipment">المعدات</button>
+            <button class="nav-btn" data-section="steps">خطوات الإنشاء</button>
+            <button class="nav-btn" data-section="simulator">محاكي الشبكة</button>
+        </nav>
+
+        <main>
+            <!-- القسم الرئيسي -->
+            <section id="home" class="section active">
+                <div class="hero">
+                    <h2>مرحباً بك في عالم الشبكات</h2>
+                    <p>هذا البرنامج التعليمي سيساعدك على فهم كيفية عمل الشبكات المحلية الصغيرة وكيفية إنشاء واحدة بنفسك.</p>
+                    
+                    <div class="cards">
+                        <div class="card">
+                            <h3>📚 تعلم المفاهيم</h3>
+                            <p>افهم المفاهيم الأساسية للشبكات والاتصالات</p>
+                        </div>
+                        <div class="card">
+                            <h3>🔧 المعدات المطلوبة</h3>
+                            <p>تعرف على الأجهزة والمعدات اللازمة لإنشاء شبكة</p>
+                        </div>
+                        <div class="card">
+                            <h3>🚀 خطوات عملية</h3>
+                            <p>اتبع خطوات سهلة لتجميع وتشغيل شبكتك</p>
+                        </div>
+                        <div class="card">
+                            <h3>🎮 محاكاة تفاعلية</h3>
+                            <p>جرب محاكي الشبكة والعب مع المفاهيم</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- قسم المفاهيم -->
+            <section id="concepts" class="section">
+                <h2>المفاهيم الأساسية</h2>
+                
+                <div class="concept-box">
+                    <h3>📡 ما هي الشبكة المحلية (LAN)؟</h3>
+                    <p>شبكة محلية تربط عدة أجهزة في منطقة جغرافية محدودة (مثل منزل أو مكتب)، مما يسمح بمشاركة الملفات والطابعات والإنترنت.</p>
+                </div>
+
+                <div class="concept-grid">
+                    <div class="concept-card">
+                        <h4>🖥️ العنوان IP</h4>
+                        <p>عنوان فريد يُعرّف كل جهاز على الشبكة</p>
+                        <code>192.168.1.100</code>
+                    </div>
+                    <div class="concept-card">
+                        <h4>🌐 الموجه (Router)</h4>
+                        <p>جهاز يربط الأجهزة ببعضها وبالإنترنت</p>
+                    </div>
+                    <div class="concept-card">
+                        <h4>📊 النطاق الترددي</h4>
+                        <p>سرعة نقل البيانات على الشبكة</p>
+                    </div>
+                    <div class="concept-card">
+                        <h4>🔐 كلمة المرور (Password)</h4>
+                        <p>حماية الشبكة من الوصول غير المصرح</p>
+                    </div>
+                </div>
+
+                <div class="concept-box">
+                    <h3>🔀 أنواع الاتصالات</h3>
+                    <div class="types-list">
+                        <div class="type-item">
+                            <strong>WiFi (لاسلكي):</strong> اتصال بدون أسلاك، مناسب للأجهزة النقالة
+                        </div>
+                        <div class="type-item">
+                            <strong>Ethernet (سلكي):</strong> اتصال بأسلاك، أسرع وأكثر استقراراً
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- قسم المعدات -->
+            <section id="equipment" class="section">
+                <h2>المعدات المطلوبة</h2>
+                
+                <div class="equipment-grid">
+                    <div class="equipment-card">
+                        <div class="equipment-icon">🌐</div>
+                        <h3>جهاز الموجه (Router)</h3>
+                        <ul>
+                            <li>يربط الأجهزة ببعضها</li>
+                            <li>يوصل الإنترنت للشبكة</li>
+                            <li>تكلفة: 300-800 ريال</li>
+                        </ul>
+                    </div>
+
+                    <div class="equipment-card">
+                        <div class="equipment-icon">🖥️</div>
+                        <h3>أجهزة الحواسيب</h3>
+                        <ul>
+                            <li>يمكن أن تكون سطح مكتب أو محمول</li>
+                            <li>تحتاج بطاقة شبكة (موجودة بالفعل)</li>
+                            <li>كل جهاز يحتاج عنوان IP</li>
+                        </ul>
+                    </div>
+
+                    <div class="equipment-card">
+                        <div class="equipment-icon">🔌</div>
+                        <h3>كابلات الشبكة (Ethernet)</h3>
+                        <ul>
+                            <li>لربط الأجهزة بالموجه مباشرة</li>
+                            <li>تعطي سرعة أفضل من WiFi</li>
+                            <li>تكلفة: 20-50 ريال</li>
+                        </ul>
+                    </div>
+
+                    <div class="equipment-card">
+                        <div class="equipment-icon">📡</div>
+                        <h3>مصدر الإنترنت</h3>
+                        <ul>
+                            <li>اتصال من شركة الإنترنت</li>
+                            <li>يسبق الموجه مباشرة</li>
+                            <li>من خلال كابل أو 4G</li>
+                        </ul>
+                    </div>
+
+                    <div class="equipment-card">
+                        <div class="equipment-icon">⚡</div>
+                        <h3>مصدر الطاقة (UPS اختياري)</h3>
+                        <ul>
+                            <li>لتجنب انقطاع التيار</li>
+                            <li>يحافظ على الشبكة عند انقطاع الكهرباء</li>
+                            <li>اختياري للشبكات الصغيرة</li>
+                        </ul>
+                    </div>
+
+                    <div class="equipment-card">
+                        <div class="equipment-icon">🔧</div>
+                        <h3>أدوات إضافية</h3>
+                        <ul>
+                            <li>موزع أسلاك (Switch) إذا أردت أجهزة أكثر</li>
+                            <li>مقابس كهربائية موثوقة</li>
+                            <li>أدوات تثبيت الأسلاك</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- قسم خطوات الإنشاء -->
+            <section id="steps" class="section">
+                <h2>خطوات إنشاء الشبكة</h2>
+                
+                <div class="steps-timeline">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>التحضير والتخطيط</h3>
+                            <ul>
+                                <li>حدد عدد الأجهزة التي ستتصل</li>
+                                <li>اختر مكاناً مركزياً للموجه</li>
+                                <li>تحقق من المسافات والأسلاك اللازمة</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>تثبيت الموجه</h3>
+                            <ul>
+                                <li>ضع الموجه في مكان مرتفع ومركزي</li>
+                                <li>وصل كابل الإنترنت (من الجدار مثلاً)</li>
+                                <li>وصل مصدر الطاقة وشغّل الموجه</li>
+                                <li>انتظر دقائق حتى يستقر</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>إعدادات الموجه الأولية</h3>
+                            <ul>
+                                <li>افتح متصفح الويب على أي جهاز</li>
+                                <li>اكتب: <code>192.168.1.1</code> أو <code>192.168.0.1</code></li>
+                                <li>ادخل اسم المستخدم وكلمة المرور الافتراضية</li>
+                                <li>غيّر كلمة المرور الإدارية للأمان</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>ربط الأجهزة الأولى</h3>
+                            <ul>
+                                <li><strong>للاتصال السلكي:</strong> صل كابل Ethernet من الموجه إلى الجهاز</li>
+                                <li><strong>للاتصال اللاسلكي:</strong> ابحث عن شبكة WiFi في الأجهزة</li>
+                                <li>اختر اسم الشبكة (SSID) وأدخل كلمة المرور</li>
+                                <li>تأكد من الاتصال برؤية علامة الشبكة</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">5</div>
+                        <div class="step-content">
+                            <h3>التحقق من الاتصال</h3>
+                            <ul>
+                                <li>افتح موجه الأوامر (Command Prompt)</li>
+                                <li>اكتب: <code>ping google.com</code></li>
+                                <li>إذا ظهرت ردود، الاتصال سليم</li>
+                                <li>كرر لكل جهاز متصل</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">6</div>
+                        <div class="step-content">
+                            <h3>تفعيل المشاركة بين الأجهزة</h3>
+                            <ul>
+                                <li>فعّل مشاركة الملفات في الإعدادات</li>
+                                <li>اسمح للأجهزة الأخرى برؤية جهازك</li>
+                                <li>اختر الملفات والمجلدات التي تشاركها</li>
+                                <li>اختبر المشاركة بنقل ملف</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tips-box">
+                    <h3>💡 نصائح مهمة</h3>
+                    <ul>
+                        <li>استخدم كلمة مرور قوية للأمان</li>
+                        <li>حدّث برامج الموجه بانتظام</li>
+                        <li>ضع الموجه بعيداً عن الأجسام المعدنية</li>
+                        <li>لا تنسَ تغيير اسم الشبكة الافتراضي</li>
+                        <li>اختبر السرعة باستخدام مواقع قياس الإنترنت</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- قسم محاكي الشبكة -->
+            <section id="simulator" class="section">
+                <h2>محاكي الشبكة التفاعلي</h2>
+                
+                <div class="simulator-container">
+                    <div class="controls">
+                        <h3>تحكم بالشبكة:</h3>
+                        <button class="btn" id="addDeviceBtn">➕ إضافة جهاز</button>
+                        <button class="btn" id="toggleRouterBtn">🔌 تشغيل/إيقاف الموجه</button>
+                        <button class="btn" id="clearBtn">🗑️ مسح الشبكة</button>
+                        <button class="btn" id="testConnectionBtn">🧪 اختبار الاتصال</button>
+                    </div>
+
+                    <div class="simulator-display">
+                        <svg id="networkDiagram" viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+                            <!-- الموجه في المركز -->
+                            <circle id="router" cx="400" cy="250" r="40" fill="#FF6B6B" stroke="#333" stroke-width="2"/>
+                            <text x="400" y="255" text-anchor="middle" font-size="24">🌐</text>
+                            <text x="400" y="310" text-anchor="middle" font-size="14" font-weight="bold">الموجه</text>
+                            
+                            <!-- نقطة الإنترنت -->
+                            <circle cx="400" cy="80" r="25" fill="#4ECDC4" stroke="#333" stroke-width="2"/>
+                            <text x="400" y="90" text-anchor="middle" font-size="18">📡</text>
+                            <line x1="400" y1="105" x2="400" y2="210" stroke="#333" stroke-width="2"/>
+                            <text x="420" y="160" font-size="12" fill="#333">الإنترنت</text>
+                        </svg>
+                    </div>
+
+                    <div class="simulator-info">
+                        <h3>معلومات الشبكة:</h3>
+                        <div id="networkInfo" class="info-box">
+                            <p>عدد الأجهزة المتصلة: <strong id="deviceCount">0</strong></p>
+                            <p>حالة الموجه: <span id="routerStatus" class="status-off">مُطفأ</span></p>
+                            <p>عنوان الشبكة: <strong>192.168.1.0/24</strong></p>
+                            <p>عنوان الموجه: <strong>192.168.1.1</strong></p>
+                            <div id="devicesList"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 - دليل إنشاء الشبكات للمبتدئين | جميع الحقوق محفوظة</p>
+            <p>تم تطويره بـ HTML/CSS/JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
